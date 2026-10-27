@@ -1,3 +1,7 @@
+minimumReleaseAge: 4320
+trustPolicy: no-downgrade
+shellEmulator: true
+
 packages:
   - emails
 
@@ -5,5 +9,3 @@ allowBuilds:
   esbuild: true
   sharp: true
   unrs-resolver: true
-
-minimumReleaseAge: 4320
