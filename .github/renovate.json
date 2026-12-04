@@ -12,7 +12,7 @@
       "enabled": false,
       "matchDatasources": ["pypi"],
       "matchDepNames": ["django"],
-      "matchUpdateTypes": ["major", "minor"]
+      "matchUpdateTypes": ["major"]
     }
   ]
 }
