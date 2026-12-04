@@ -1,4 +1,7 @@
 minimumReleaseAge: 4320
+minimumReleaseAgeExcludePrune: true
+
+trustPolicyExcludePrune: true
 trustPolicy: no-downgrade
 shellEmulator: true
 
