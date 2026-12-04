@@ -33,6 +33,7 @@ app.autodiscover_tasks()
 def setup_periodic_tasks(sender: Celery, **kwargs):
     from dkmovie.titles.tasks import populate_movies_from_tmdb  # noqa: PLC0415
     from dkmovie.titles.tasks import populate_series_from_tmdb  # noqa: PLC0415
+    from dkmovie.users.tasks import clear_expired_usersessions  # noqa: PLC0415
 
     sender.add_periodic_task(
         crontab(minute=0, hour=0),
@@ -43,4 +44,9 @@ def setup_periodic_tasks(sender: Celery, **kwargs):
         crontab(minute=0, hour=0),
         populate_series_from_tmdb.s(),
         name="Populate series from TMDB",
+    )
+    sender.add_periodic_task(
+        crontab(minute=0, hour=3),
+        clear_expired_usersessions.s(),
+        name="Clear expired user sessions",
     )
