@@ -1,5 +1,6 @@
 from celery import shared_task
 from django.conf import settings
+from django.core.management import call_command
 from django.utils import translation
 from django.utils.translation import gettext_lazy as _
 
@@ -36,3 +37,9 @@ def send_account_deleted_email_task(
 
     if language_code and language_code != settings.LANGUAGE_CODE:
         translation.deactivate()
+
+
+@shared_task(**default_task_params("clear_expired_usersessions"))
+def clear_expired_usersessions(self) -> None:
+    """Remove expired allauth user sessions."""
+    call_command("clear_usersessions")
