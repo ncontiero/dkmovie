@@ -204,8 +204,8 @@ importers:
         specifier: 1.1.1
         version: 1.1.1(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       filepond:
-        specifier: 4.32.16
-        version: 4.32.16
+        specifier: 5.0.6
+        version: 5.0.6
       input-otp:
         specifier: 1.5.0
         version: 1.5.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
@@ -3890,8 +3890,8 @@ packages:
   file-entry-cache@11.1.5:
     resolution: {integrity: sha512-+PFTHITI08JIGhnNpGNI8T8inUpgZfk3GNEqfT9R2zZV2iFXg3CvqzSl/uEhs7TSGujYRELEANyDvS8Fj7+S7Q==}
 
-  filepond@4.32.16:
-    resolution: {integrity: sha512-zzxnWCm0JFvCeognGCvrmPPPOFO2MAa+5knDtBaoSPaMU7poEHHO36BcgveW/rC1kwmrEECZ5a04vNMRbTBlvA==}
+  filepond@5.0.6:
+    resolution: {integrity: sha512-+p8JZsO2znhxMDR4OZQG1OCufApEH75+jhHIzyFq35NJtMaEn85frxpYlCTNiM4CzGT+7XjdpPRBVMX7pqWfcA==}
 
   fill-range@7.1.1:
     resolution: {integrity: sha512-YsGpe3WHLK8ZYi4tWDg2Jy3ebRz2rXowDxnld4bkQB00cc/1Zw9AWnC0i9ztDJitivtQvaI9KaLyKrc+hBW0yg==}
@@ -9578,7 +9578,7 @@ snapshots:
     dependencies:
       flat-cache: 6.1.23
 
-  filepond@4.32.16: {}
+  filepond@5.0.6: {}
 
   fill-range@7.1.1:
     dependencies:
