@@ -11,7 +11,7 @@ dependencies = [
   "celery==5.7.0",
   "collectfasta==3.3.5",
   "dj-database-url==3.1.2",
-  "django==6.0.8",
+  "django==6.0.11",
   "django-allauth[headless,socialaccount,mfa]==65.23.1",
   "django-anymail[brevo]==15.3",
   "django-celery-beat==2.9.0",
