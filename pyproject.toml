@@ -29,7 +29,7 @@ dependencies = [
   "pillow==13.0.0",
   "psycopg[c]==3.3.10",
   "python-decouple==3.8",
-  "python-slugify==9.2.1",
+  "python-slugify==10.0.1",
   "redis==8.2.1",
   "requests==2.34.2",
 ]
